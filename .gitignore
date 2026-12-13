@@ -1,0 +1,9 @@
+.tools/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.venv/
+.env
+anaconda_projects/
+*.vcd
+work-obj*.cf
