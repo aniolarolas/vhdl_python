@@ -7,3 +7,4 @@ __pycache__/
 anaconda_projects/
 *.vcd
 work-obj*.cf
+/quartus_*/
